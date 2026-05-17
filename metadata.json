@@ -1,0 +1,6 @@
+{
+  "name": "Zaheer AI",
+  "description": "Next-generation futuristic AI landing page with immersive animations, glassmorphism, and interactive AI demos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
